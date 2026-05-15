@@ -100,3 +100,6 @@ select employee_id, full_name, salary
 from Employees
 order by salary desc
 limit 3 offset 1;
+-- Tạo một chỉ mục (index) tên idx_assignment_dates trên bảng Work_Assignments dựa trên hai cột start_date và completed_date nhằm tối ưu truy vấn.
+CREATE INDEX  idx_assignment_dates 
+ON Work_Assignments  (start_date , completed_date );
